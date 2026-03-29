@@ -1,0 +1,32 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+}
+
+.container{
+    /* width: 500px;
+    margin: auto; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 7%;
+}
+
+#color-box{
+    width: 180px;
+    height: 180px;
+    background-color: cornflowerblue;
+    margin: 4%;
+    border-radius: 20%;
+}
+
+#change-color-btn{
+    padding : 10px;
+    border-radius: 5%;
+    border: none;
+    box-shadow: 1px 2px 0 cornflowerblue;
+    font-family: cursive;
+}
